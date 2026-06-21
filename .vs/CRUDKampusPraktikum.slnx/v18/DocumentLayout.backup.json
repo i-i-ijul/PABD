@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|c:\\smt4\\pabd\\crudkampuspraktikum\\crudkampuspraktikum\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|C:\\Smt4\\PABD\\CRUDKampusPraktikum\\crudkampuspraktikum\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|c:\\smt4\\pabd\\crudkampuspraktikum\\crudkampuspraktikum\\mahasiswa.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\mahasiswa.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|C:\\Smt4\\PABD\\CRUDKampusPraktikum\\crudkampuspraktikum\\formrekapdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\formrekapdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|C:\\Smt4\\PABD\\CRUDKampusPraktikum\\crudkampuspraktikum\\mahasiswa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\mahasiswa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|C:\\Smt4\\PABD\\CRUDKampusPraktikum\\crudkampuspraktikum\\mahasiswa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\mahasiswa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|C:\\Smt4\\PABD\\CRUDKampusPraktikum\\crudkampuspraktikum\\formrekapdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\formrekapdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|C:\\Smt4\\PABD\\CRUDKampusPraktikum\\crudkampuspraktikum\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|C:\\Smt4\\PABD\\CRUDKampusPraktikum\\crudkampuspraktikum\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|C:\\Smt4\\PABD\\CRUDKampusPraktikum\\crudkampuspraktikum\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701BAE15-36EF-48CA-B99C-8BEDDDD6DC91}|CRUDKampusPraktikum\\CRUDKampusPraktikum.csproj|solutionrelative:crudkampuspraktikum\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormRekapData.cs",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\FormRekapData.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\FormRekapData.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\FormRekapData.cs*",
+              "RelativeToolTip": "CRUDKampusPraktikum\\FormRekapData.cs*",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAIwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T13:20:46.972Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\Form2.Designer.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form2.Designer.cs",
+              "RelativeToolTip": "CRUDKampusPraktikum\\Form2.Designer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAxwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T12:15:45.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mahasiswa.cs",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Mahasiswa.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\Mahasiswa.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Mahasiswa.cs",
+              "RelativeToolTip": "CRUDKampusPraktikum\\Mahasiswa.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAqwKAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T14:15:46.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mahasiswa.cs [Design]",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Mahasiswa.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\Mahasiswa.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Mahasiswa.cs [Design]",
+              "RelativeToolTip": "CRUDKampusPraktikum\\Mahasiswa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T14:15:44.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Mahasiswa.rpt",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Mahasiswa.rpt",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\Mahasiswa.rpt",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Mahasiswa.rpt",
+              "RelativeToolTip": "CRUDKampusPraktikum\\Mahasiswa.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-06-14T14:15:30.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormRekapData.cs [Design]",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\FormRekapData.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\FormRekapData.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\FormRekapData.cs [Design]*",
+              "RelativeToolTip": "CRUDKampusPraktikum\\FormRekapData.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T12:55:07.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form2.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\Form2.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form2.cs [Design]",
+              "RelativeToolTip": "CRUDKampusPraktikum\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T13:45:26.795Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\Form1.Designer.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form1.Designer.cs*",
+              "RelativeToolTip": "CRUDKampusPraktikum\\Form1.Designer.cs*",
+              "ViewState": "AgIAANABAAAAAAAAAAAiwOUBAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T03:28:38.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\Form1.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form1.cs [Design]*",
+              "RelativeToolTip": "CRUDKampusPraktikum\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T03:28:32.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUDKampusPraktikum\\Form1.cs",
+              "ToolTip": "C:\\Smt4\\PABD\\CRUDKampusPraktikum\\CRUDKampusPraktikum\\Form1.cs*",
+              "RelativeToolTip": "CRUDKampusPraktikum\\Form1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T03:30:37.291Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
